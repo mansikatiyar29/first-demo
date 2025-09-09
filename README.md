@@ -1,2 +1,2 @@
 # first-demo
-This is a demo for Git and Github Class.
+This is a demo for Git and Github.
